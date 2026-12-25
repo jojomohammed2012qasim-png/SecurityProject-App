@@ -1,48 +1,36 @@
-# 👑 Black King - Ultra-Fast Security System & GUI Dashboard
+# 👑 Black King — Desktop Security System & Graphical Dashboard
 
-**Designed & Invented by: Jana Mohammed © 2026**  
-*Next-Generation 32-bit Native Desktop Security & Multi-Station Deception Architecture.*
+**Designed & Developed by:** Jana Mohammed © 2026  
+*A multi-stage cybersecurity, isolation, and deception engineering project built in Rust for Windows (64-bit).*
 
 ---
 
 ## 🌟 Introduction & Vision
-
-Black King is an enterprise-grade, ultra-fast native desktop security system engineered from scratch in Rust. Built with microsecond execution capabilities and an immaculate Blue-Slate GUI dashboard, it delivers absolute zero-impact threat isolation, kernel shielding, and multi-station defensive operations across 5 international languages.
+**Black King** is a native desktop security system built from the ground up using **Rust**. The project aims to deliver a lightweight, high-performance defensive architecture focused on decoupling threat interactions through multi-stage isolation and deception layers, paired with a graphical dashboard built with `egui/eframe` and dynamic support for 5 global languages.
 
 ---
 
 ## 🏛️ System Architecture & Core Modules
-
-[ Black King Core Orchestrator ]  
-├── Station 1: Deception Engine (Honeypot & Registry Mirroring)  
-├── Station 2: Dark Zone (Hardware Display & Kernel Isolation)  
-├── Station 3: Purge Engine (AES-256-GCM Secure Memory Scrubbing)  
-├── Network Guard (Instant NIC Air-Gap Severing & C2 Protection)  
-├── USB Shield (Malicious Peripheral Interception)  
-├── Security Logger (Microsecond Timestamped Audit Trail)  
-└── Enterprise Localization Engine (JSON Powered - 5 Languages)
-
----
-
-## ⚡ Key Engineering Highlights
-
-* **Zero System Footprint:** Designed for absolute efficiency, operating with 0% CPU and 0% RAM overhead during idle states.
-* **5-Language Dynamic Localization:** Fully integrated translation engine supporting Arabic, English, Spanish, Russian, and French.
-* **Hardware-Level Severance:** Instant network air-gapping and display buffer blanking to eliminate data leakage and telemetry tracking.
-* **Cryptographic Memory Wiping:** Employs AES-256-GCM patterns to completely sanitize isolated sandbox RAM, leaving a 0.00% forensic footprint.
-* **Automated CI/CD Pipeline:** Fully configured with GitHub Actions to build release-ready Windows executables automatically.
-
----
-
-## 🛠️ Technology Stack & Requirements
-
-* **Core Language:** Pure Native Rust (Memory-Safe & High-Performance)
-* **GUI Framework:** eframe & egui (Custom Blue-Slate Aesthetic)
-* **Data Serialization:** serde & serde_json
-* **Target Environment:** Windows 10 / 11 (64-bit Native)
-
----
-
-## 📜 Intellectual Property & Patent Notice
-
-All architectural designs, multi-station deception workflows, custom logic implementations, and codebase structures are exclusively designed, invented, and owned by Jana Mohammed. All Rights Reserved © 2026.
+```text
+[Black King Core - Orchestrator]
+├── Stage 1: Deception Engine (Intrusion trap & system registry mirroring)
+├── Stage 2: Dark Zone (Device view & process isolation)
+├── Stage 3: Sanitization Engine (Temporary memory wiping using AES-256-GCM)
+├── Network Guard (Monitoring & terminating suspicious process connections / C2 resistance)
+├── USB Shield (Monitoring & intercepting untrusted peripheral devices)
+├── Security Logger (High-precision audit log)
+└── Localization Engine (JSON-backed - supports 5 languages)
+⚡ Key Features & Engineering Goals
+​Low Resource Footprint: Built in Rust to minimize CPU and RAM usage while idle, with fixed resource caps designed to prevent exhaustion under load.
+​Dynamic Localization Engine: Built-in support for five languages (Arabic, English, Spanish, Russian, and French).
+​Network & Response Isolation: Mechanisms to monitor and sever suspicious process connections, reducing data exfiltration and telemetry tracking.
+​Memory Sanitization: Uses AES-256-GCM and isolated temporary memory wiping techniques to minimize forensic artifacts and residual data after sessions end.
+​Automated CI/CD Pipeline: Configured with GitHub Actions to automatically build Windows executable binaries.
+​🛠️ Tech Stack & Requirements
+​Core Language: Rust (memory-safe, high-performance).
+​Graphical User Interface: egui and eframe.
+​Data Serialization & Localization: serde and serde_json.
+​Target Platform: Windows 10 / 11 (native 64-bit).
+​📜 Intellectual Property
+​All architectural designs, multi-stage deception workflows, custom logic implementations, and data structures are designed and exclusively owned by Jana Mohammed.
+All rights reserved © 2026.
